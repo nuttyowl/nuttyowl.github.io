@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nutty Owl</title>
+  <meta name="description" content="Nutty Owl makes small, focused iPhone apps.">
+  <link rel="icon" href="owl.jpg">
+  <style>
+    :root {
+      --bg: #FFFFFF; --text: #1C1C1E; --muted: #6E6E73; --line: #E5E5EA; --accent: #C2410C;
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #000000; --text: #F5F5F7; --muted: #98989D; --line: #2C2C2E; --accent: #FF8A3D; }
+      .owl { border-radius: 24px; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 560px; margin: 0 auto; padding: 64px 24px 48px; }
+    .owl { width: 128px; height: 128px; display: block; margin-bottom: 24px; }
+    h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); margin: 0 0 40px; }
+    h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 0 0 12px; }
+    ul { list-style: none; padding: 0; margin: 0 0 40px; border-top: 1px solid var(--line); }
+    li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .empty { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="owl" src="owl.jpg" alt="Nutty Owl mascot">
+    <h1>Nutty Owl</h1>
+    <p class="lead">Small, focused apps for iPhone. No accounts, no clutter. Your data stays on your device.</p>
+
+    <h2>Apps</h2>
+    <ul>
+      <li class="empty">The first app is on its way.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <ul>
+      <li><a href="mailto:nuttyowl.apps@gmail.com">nuttyowl.apps@gmail.com</a></li>
+    </ul>
+
+    <footer>© 2026 Nutty Owl</footer>
+  </main>
+</body>
+</html>
